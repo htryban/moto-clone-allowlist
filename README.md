@@ -83,4 +83,15 @@ itself ("Stop zygisk due to crash"). Any value up to 505 is safe. This module do
 
 ## License
 
-MIT
+Copyright (C) 2026 Henry Tryban
+
+Moto Clone Allowlist is free software: you can redistribute it and/or modify it under the terms of
+the [GNU General Public License, version 3](LICENSE). Anyone who shares this module or a version
+of it must share its full source under the same license. Versions before this license change
+(commit `91f37ea` and earlier) were released under the MIT License.
+
+### Name and icon
+
+The license covers the code, not the Moto Clone Allowlist name or its icon. Use them only to refer
+to this module or in unmodified builds of it. If you publish a modified version, give it a
+different name, icon and application ID so it isn't mistaken for this module.
